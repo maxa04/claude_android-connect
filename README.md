@@ -8,6 +8,7 @@
 
 <p><strong>Lass Claude direkt auf deinem Android-Gerät arbeiten, statt adb-Befehle selbst zusammenzusuchen.</strong></p>
 
+[![License: MIT][license-shield]][license-url]
 [![Version][version-shield]][version-url]
 [![Claude Code Plugin][plugin-shield]][plugin-url]
 [![Android][android-shield]][android-url]
@@ -99,10 +100,16 @@ Für WLAN müssen Rechner und Handy im selben, vertrauenswürdigen Netz sein. Ab
 
 Version 0.1.0. Das Plugin wurde validiert und testweise installiert, aber noch nicht mit einem echten Gerät erprobt.
 
+## Lizenz
+
+Open Source unter der [MIT-Lizenz](LICENSE).
+
 ---
 
 <div align="center"><sub>Crafted with Readme Craft</sub></div>
 
+[license-shield]: https://img.shields.io/badge/license-MIT-green
+[license-url]: LICENSE
 [version-shield]: https://img.shields.io/badge/version-0.1.0-blue
 [version-url]: .claude-plugin/plugin.json
 [plugin-shield]: https://img.shields.io/badge/Claude_Code-Plugin-d97757
