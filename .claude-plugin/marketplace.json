@@ -1,0 +1,12 @@
+{
+  "name": "claude-android-connect",
+  "description": "Marketplace für das Plugin android-connect",
+  "owner": { "name": "maxa04" },
+  "plugins": [
+    {
+      "name": "android-connect",
+      "source": "./",
+      "description": "Android-Geräte per USB oder WLAN über adb mit Claude verbinden und bedienen"
+    }
+  ]
+}

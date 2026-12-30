@@ -1,0 +1,5 @@
+{
+  "name": "android-connect",
+  "version": "0.1.0",
+  "description": "Android-Geräte per USB oder WLAN über adb mit Claude verbinden und bedienen"
+}
