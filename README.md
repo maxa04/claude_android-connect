@@ -1,6 +1,11 @@
 <div align="center">
 
-<h1>android-connect</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/logo.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/logo.svg">
+  <img alt="android-connect" src=".github/logo.svg" width="440">
+</picture>
+
 <p><strong>Lass Claude direkt auf deinem Android-Gerät arbeiten, statt adb-Befehle selbst zusammenzusuchen.</strong></p>
 
 [![Version][version-shield]][version-url]
